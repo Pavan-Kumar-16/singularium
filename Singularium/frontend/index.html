@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Task Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Smart Task Analyzer</h1>
+    
+    <!-- Task Input Section -->
+    <section id="input-section">
+      <h2>Add a Task</h2>
+      <form id="taskForm">
+        <input name="id" placeholder="Task ID (Required)" required>
+        <input name="title" placeholder="Title (Required)" required>
+        <input name="due_date" type="date" placeholder="Due Date">
+        <input name="estimated_hours" type="number" placeholder="Estimated Hours">
+        <input name="importance" type="number" min="1" max="10" placeholder="Importance 1-10">
+        <input name="dependencies" placeholder="Dependencies (comma separated IDs)">
+        <button type="submit">Add</button>
+      </form>
+
+      <h3>Or Paste Tasks</h3>
+      <textarea id="bulkInput" rows="6" placeholder='[ {"id":"t1","title":"Task"} ]'></textarea>
+
+      <label>Strategy:</label>
+      <select id="strategy">
+        <option value="smart">Smart Balance</option>
+        <option value="fastest">Fastest Wins</option>
+        <option value="high_impact">High Impact</option>
+        <option value="deadline">Deadline Driven</option>
+      </select>
+
+      <button id="analyzeBtn">Analyze Tasks</button>
+    </section>
+
+    <!-- Output Section -->
+    <section id="output-section">
+      <h2>Results</h2>
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

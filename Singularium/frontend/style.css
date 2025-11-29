@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0f0f11;
+  color: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #00eaff;
+}
+
+input, textarea, select, button {
+  width: 100%;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  background: #0084ff;
+  color: #fff;
+  cursor: pointer;
+}
+button:hover {
+  background: #005fcc;
+}
+
+.task {
+  padding: 10px;
+  border-radius: 8px;
+}
+.high {
+  background: #35b63c;
+}
+.medium {
+  background: #dcaa35;
+}
+.low {
+  background: #cc4444;
+}
+
+pre {
+  white-space: pre-wrap;
+}
+
+.task-preview {
+  opacity: 0.8;
+  background: #333;
+  padding: 4px;
+  border-radius: 4px;
+}
